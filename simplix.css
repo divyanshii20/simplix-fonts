@@ -1,0 +1,61 @@
+/* ============================================================
+   Simplix font kit — Simplixart brand typefaces
+   Drop into any product with one line:
+     <link rel="stylesheet" href="https://<your-host>/simplix.css">
+   Then use:  font-family: 'Simplix Display', ...   (headings)
+              font-family: 'Simplix Sans', ...       (body)
+
+   Fonts are referenced with RELATIVE urls, so host this file in the
+   SAME folder as the .woff2 files and it works on any domain/CDN.
+   Based on Bricolage Grotesque + Schibsted Grotesk (SIL OFL 1.1),
+   customized for Simplix (renamed + slashed-zero default).
+   ============================================================ */
+
+/* ── Simplix Display (headings / wordmark) ─────────────────── */
+@font-face {
+  font-family: 'Simplix Display';
+  font-style: normal; font-weight: 500; font-display: swap;
+  src: url('./simplix-display-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Simplix Display';
+  font-style: normal; font-weight: 600; font-display: swap;
+  src: url('./simplix-display-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Simplix Display';
+  font-style: normal; font-weight: 700; font-display: swap;
+  src: url('./simplix-display-700.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Simplix Display';
+  font-style: normal; font-weight: 800; font-display: swap;
+  src: url('./simplix-display-800.woff2') format('woff2');
+}
+
+/* ── Simplix Sans (body / UI) ──────────────────────────────── */
+@font-face {
+  font-family: 'Simplix Sans';
+  font-style: normal; font-weight: 400; font-display: swap;
+  src: url('./simplix-sans-400.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Simplix Sans';
+  font-style: normal; font-weight: 500; font-display: swap;
+  src: url('./simplix-sans-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Simplix Sans';
+  font-style: normal; font-weight: 600; font-display: swap;
+  src: url('./simplix-sans-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Simplix Sans';
+  font-style: normal; font-weight: 700; font-display: swap;
+  src: url('./simplix-sans-700.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Simplix Sans';
+  font-style: normal; font-weight: 800; font-display: swap;
+  src: url('./simplix-sans-800.woff2') format('woff2');
+}
